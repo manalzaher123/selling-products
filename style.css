@@ -1,0 +1,211 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+header{
+    width: 100%;
+    height: auto;
+}
+header span{
+    float: right;
+    color: rgb(216, 13, 121);
+    text-transform: capitalize;
+    margin: 5px 20px;
+    font-size: 20px;
+}
+header nav{
+    text-align: left;
+    margin: 10px;
+}
+header nav ul{
+    list-style: none;
+    margin: 20px;
+    direction: rtl;
+}
+header nav ul li{
+    display: inline;
+    padding: 10px;
+    font-size: 18px;
+}
+header nav ul a{
+    text-decoration: none;
+    color: rgb(53, 51, 51);
+    
+}
+header div{
+    width: 100%;
+    height: 200px;
+    background-color:mistyrose;
+    position: relative;
+}
+header div h1{
+    position: absolute;
+    top: 50px;
+    left: 400px;
+}
+header div h5{
+    position: absolute;
+    top: 100px;
+    left: 500px;
+    color: rgb(53, 51, 51);
+    font-size: 15px;
+    padding: 10px;
+}
+section{
+    width: 100%;
+    height: auto;
+    margin: auto;
+  
+}
+section h2{
+     color: rgb(216, 13, 121); 
+     text-align: center;
+     margin: 50px;
+}
+.parent{
+    width: 100%;
+    height: auto;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+}
+.pic{
+    width: 50%;
+    height: auto;
+   
+}
+.pic img{
+    width: 50%;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px solid rgb(245, 222, 227);
+}
+.pic img:hover{
+    transform: scale(1.1);
+    filter:brightness(1.1);
+}
+.pic p{
+    text-align: center;
+    font-size: 20px;
+}
+.pic span{
+    color: rgb(216, 13, 121);  
+    margin-top: 10px;
+    direction: rtl;
+    unicode-bidi: plaintext;
+    display: inline-block;
+}
+.pic input{
+    color: white;
+    background-color: rgb(236, 35, 119) ;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.a{
+    width: 100%;
+    height: 200px;
+  background-color: rgb(248, 242, 242);
+  margin-top:100px;
+  padding: 5px 0px ;
+}
+.a p{
+    color: rgb(53, 51, 51);
+    text-align: center;
+    font-size: 20px;
+    padding: 20px;
+}
+.a p span{
+    color:rgb(236, 35, 119);
+}
+/* .sec-caro{
+    width: 100%;
+    height: 300px;
+} */
+.discount{
+    width: 100%;
+    height: 100px;
+    /* background-color: rgb(248, 242, 242); */
+  margin-top:100px;
+  padding: 5px 0px ;
+}
+.discount h2{
+    width: 60%;
+    height: 150px;
+    font-size: 30px;
+    background-color: rgb(253, 233, 121);
+    margin: 15px;
+    padding: 15px;
+}
+
+
+.carousel-item img{
+    width: 100%;
+    max-height: 400px;
+   
+}
+.sec-t-dis{
+    width: 100%;
+    height: auto;
+}
+table{
+    width: 100%;
+    height: 100px;
+    text-align: center;
+    border: 1px solid rgb(253, 233, 121);
+    background-color: rgb(247, 239, 229);
+    margin-top: 40px;
+}
+table tr td{
+    border: 1px solid rgb(253, 233, 121);
+    background-color: rgb(253, 253, 253);
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 15px;
+    color: rgb(168, 31, 31);
+}
+.discount{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+   
+}
+ .disc-pic{
+    width: 100%;
+    height: auto;
+   
+  
+}
+.disc-pic img{
+    width: 50%;
+    height: 250px;
+    border-radius: 100px;
+    
+
+}
+.disc-pic span{
+    background-color:rgb(168, 31, 31) ;
+    color: bisque;
+    padding: 10px;
+    border-radius: 10px;
+    margin:  20px ;
+}
+footer{
+    width: 100%;
+    height: 300px;
+    margin-top: 200px;
+}
+footer h3{
+    color: rgb(216, 13, 121); 
+    text-align: center;
+}
+footer h4{
+    color: gray;
+    text-align: center;
+    background-color: rgb(235, 230, 230);
+    margin-top: 100px;
+    padding: 20px;
+}
